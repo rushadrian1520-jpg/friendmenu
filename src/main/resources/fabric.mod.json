@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "friendmenu",
+  "version": "1.0.0",
+  "name": "Friend Menu",
+  "description": "Client-side mod menu with X-Ray, Fullbright and Sprint for private servers.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.friendmenu.FriendMenuClient"] },
+  "mixins": ["friendmenu.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "fabric-api": "*" }
+}
